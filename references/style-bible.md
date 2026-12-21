@@ -1,6 +1,8 @@
-# PuniChibi Style Bible
+# PuniChibi Style Bible — Default `puni` (软萌粗线条平涂风)
 
-Complete visual grammar distilled from the four canonical PuniChibi references (`assets/style-refs/ref-01` through `ref-04`). Consult this guide when you need precise details on linework, facial construction, poses, accessories, or fixing style drift.
+Complete visual grammar for the default **`puni`** style distilled from the four canonical PuniChibi references (`assets/style-refs/ref-01` through `ref-04`). Consult this guide when you need precise details on linework, facial construction, poses, accessories, or fixing style drift.
+
+> Looking for the hand-drawn crayon sketch style (`crayon` · 蜡笔手绘涂鸦风)? Read [`crayon-style-bible.md`](crayon-style-bible.md).
 
 ---
 
